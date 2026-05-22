@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #050816;
+  color: white;
+}
+
+header {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #050816, #0b1026);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: rgba(0,0,0,0.4);
+  position: sticky;
+  top: 0;
+}
+
+nav h1 {
+  color: cyan;
+  text-shadow: 0 0 10px cyan;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h2 {
+  font-size: 60px;
+  color: cyan;
+  text-shadow: 0 0 20px cyan;
+}
+
+.hero p {
+  margin: 20px 0;
+  font-size: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: cyan;
+  color: black;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 0 20px cyan;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.products {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.products h2 {
+  margin-bottom: 40px;
+  color: cyan;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #111936;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid cyan;
+  box-shadow: 0 0 15px rgba(0,255,255,0.3);
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  color: cyan;
+}
+
+.contact {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+}
